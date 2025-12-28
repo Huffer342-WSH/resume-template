@@ -1,0 +1,49 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		//=========================================================================
+		//  LaTeX WorkShop
+		//=========================================================================
+		// 当设置为"never"时，禁用了保存LaTeX文档时自动编译的功能。
+		"latex-workshop.latex.autoBuild.run": "onFileChange",
+		// 启用VS Code编辑器中的LaTeX文件右键菜单。
+		"latex-workshop.showContextMenu": true,
+		// 启用LaTeX Workshop的智能感知功能，包括代码自动完成、参数信息等。
+		"latex-workshop.intellisense.package.enabled": true,
+		// 禁用错误信息在编辑器中的显示。
+		"latex-workshop.message.error.show": false,
+		// 禁用警告信息在编辑器中的显示。
+		"latex-workshop.message.warning.show": false,
+		// 定义了LaTeX编译工具的配置，包括工具名称、命令和参数。
+		"latex-workshop.latex.tools": [
+			{
+				"name": "latexmk", // 工具名称：latexmk
+				"command": "latexmk",
+				"args": []
+			},
+		],
+		// 定义了LaTeX编译流程的名称和使用的编译工具序列。
+		"latex-workshop.latex.recipes": [
+			{
+				"name": "LaTeXmk",
+				"tools": [
+					"latexmk"
+				]
+			},
+		],
+		// 定义了编译过程中生成的临时文件类型，这些文件在清理时会被删除。
+		"latex-workshop.latex.clean.fileTypes": [
+			"build/aux",
+		],
+		// 设置默认使用上次使用的编译流程。
+		"latex-workshop.latex.recipe.default": "lastUsed",
+		// 设置PDF查看器中同步TeX的快捷键为双击。
+		"latex-workshop.view.pdf.internal.synctex.keybinding": "double-click",
+		"latex-workshop.linting.chktex.enabled": true,
+		"latex-workshop.formatting.latex": "latexindent"
+	},
+}

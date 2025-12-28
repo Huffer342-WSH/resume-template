@@ -1,0 +1,88 @@
+\documentclass{resume}
+
+% 加载主题
+\loadtheme{simple-blue}
+
+\begin{document}
+
+% --- 个人信息 ---
+\header{张三}
+{138-0000-0000}
+{zhangsan@email.com}
+{
+    % --- 自定义（github、博客）---
+    \faGithub\ \href{https://github.com/zhangsan}{github.com/zhangsan}
+    \quad \textbullet \quad
+    \faBlog\ \href{https://zhangsan.me}{zhangsan.me}
+}
+{images/avatar.jpg}   % 照片路径
+{images/emblem.jpg}   % 校徽路径 (如果不想显示，留空 {} 即可)
+
+% --- 教育经历 ---
+\section{教育经历}
+
+% 参数说明:
+% 1:时间, 2:学校, 3:Tag, 4:学位, 5:专业, 6:实验室(可选), 7:校园经历(可选)
+
+% 示例1：全都有
+\eduEntry{2022.09 -- 2025.06}
+{北京大学}
+{985 / 211}
+{硕士}
+{计算机科学与技术}
+{智能计算实验室} % 实验室
+{校研究生会技术部部长} % 校园经历
+
+% 示例2：没有实验室，但有校园经历
+\eduEntry{2018.09 -- 2022.06}
+{某某大学}
+{211}
+{学士}
+{软件工程}
+{} % 实验室留空
+{校辩论队队长 / 班长} % 校园经历
+
+% --- 专业技能 ---
+\section{专业技能}
+\begin{itemize}
+    \item \textbf{编程语言}: Java (熟练), Python (熟悉), C++ (了解)
+    \item \textbf{框架/工具}: Spring Boot, Vue.js, Docker, Kubernetes
+\end{itemize}
+
+% --- 实习经历 ---
+\section{实习经历}
+
+\begin{experience}{腾讯科技 (深圳) 有限公司}{2024.06 -- 2024.09}{后端开发实习生}
+    \expContent{项目职责}{负责微信支付某营销活动的后端接口设计与实现。}
+    \expContent{主要工作}{重构老旧模块，响应时间从 200ms 降至 50ms。}
+    \expContent{技术成果}{独立完成 5 个核心接口开发，无 P0 级 Bug。}
+\end{experience}
+
+\begin{experience}{字节跳动}{2023.06 -- 2023.09}{大数据研发实习生}
+    \expContent{项目职责}{参与抖音推荐算法的数据清洗管道建设。}
+    \expContent{主要工作}{编写 Flink 实时计算任务，处理 TB 级日志。}
+\end{experience}
+
+% --- 项目经历 ---
+\section{项目经历}
+
+\begin{experience}{图像风格迁移系统}{2023.01 -- 2023.05}{队长}
+    \expContent{项目描述}{基于 GAN 的图像处理平台，支持任意风格迁移。}
+    \expContent{主要工作}{使用 PyTorch 复现 GatsbyGAN 模型；后端 Flask，前端微信小程序。}
+\end{experience}
+
+% --- 荣誉奖项 ---
+\section{荣誉奖项}
+\begin{itemize}
+    \item 2023年 全国大学生数学建模竞赛 \textbf{一等奖}
+    \item 2022年 ACM-ICPC 亚洲区域赛 \textbf{银牌}
+\end{itemize}
+
+% --- 个人评价 ---
+\section{个人评价}
+\begin{itemize}
+    \item 热爱技术，具备良好的代码规范。
+    \item 具备较强的抗压能力和团队协作精神。
+\end{itemize}
+
+\end{document}
